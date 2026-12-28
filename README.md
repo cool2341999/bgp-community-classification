@@ -1,6 +1,6 @@
 # BGP Community Classification — Code and Datasets
 
-Research code and datasets for classifying the semantics of BGP communities from
+Research code and datasets for classifying the intent of BGP communities from
 AS-path observations. For each community (`AS:value`) the pipeline compares the
 AS paths that carry it ("on" paths) with those that do not ("off" paths) and
 assigns a label such as `action` / `info` or a finer category.
