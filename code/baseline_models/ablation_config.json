@@ -1,0 +1,7 @@
+[
+    {"name": "full", "exclude": []},
+    {"name": "no_basic", "exclude": ["basic","path_len"]},
+    {"name": "no_relationship", "exclude": ["relationship_ratios", "on_path_triples"]},
+    {"name": "no_as_metadata", "exclude": ["as_metadata"]},
+    {"name": "no_as_rank", "exclude": ["as_rank"]}
+]

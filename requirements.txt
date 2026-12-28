@@ -1,0 +1,13 @@
+# Deep learning model (code/model) and downstream analysis
+torch>=2.0          # weights_only=True is used when loading checkpoints
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+scipy
+tqdm
+optuna              # only needed for training/auto_tuner_multi.py
+
+# Traditional ML baselines (code/baseline_models)
+xgboost
