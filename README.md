@@ -76,8 +76,7 @@ download link and where each archive should be extracted.
 
 ## Notes
 
-- Input paths may carry `{...}` noise; each path is stored as a `|`-separated
-  list of AS numbers with a space-separated AS sequence inside.
+- Each path is stored as a `|`-separated list of AS numbers with a space-separated AS sequence inside.
 - Raw paths are suffixes ending at the origin AS; the loader reverses them so
   that position 0 is the origin, which the pairwise branch relies on.
 
