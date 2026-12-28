@@ -81,3 +81,11 @@ download link and where each archive should be extracted.
 - Raw paths are suffixes ending at the origin AS; the loader reverses them so
   that position 0 is the origin, which the pairwise branch relies on.
 
+## License
+
+The [MIT License](LICENSE) applies only to the original source code in `code/`.
+
+Datasets in `dataset/` and externally hosted archives are excluded from this
+license. See [Sources and terms](dataset/EXTERNAL_DOWNLOAD.md#sources-and-terms)
+for information about data providers and redistribution. Third-party materials
+remain subject to their respective licenses and terms of use.
